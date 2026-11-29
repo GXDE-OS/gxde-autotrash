@@ -1,3 +1,16 @@
+gxde-autotrash (2.0.0) unstable; urgency=low
+
+  * Rewrite the management UI with Qt 6 and DTK2Widget, replacing the
+    zenity/garma dialogs.
+  * Add a settings window with an automatic-cleanup switch, a retention
+    period field and a clean-now button.
+  * Fix the gxde-k9 timer running every minute inside the selected hours.
+  * Migrate legacy timer entries while leaving custom schedules untouched.
+  * Send a desktop notification after a manual cleanup.
+  * Translate the interface with Qt Linguist instead of transhell.
+
+ -- shenmo <shenmo@spark-app.store>  Sun, 29 Nov 2026 13:53:05 +0800
+
 gxde-autotrash (1.2.0) UNRELEASED; urgency=low
 
   * feat: Now only notify when maunally clean

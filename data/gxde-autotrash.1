@@ -1,0 +1,46 @@
+.TH GXDE-AUTOTRASH 1 "2026-11-29" "gxde-autotrash 2.0.0" "User Commands"
+.SH NAME
+gxde-autotrash \- configure automatic cleanup of the GXDE trash
+.SH SYNOPSIS
+.B gxde-autotrash
+[\fB\-\-cleanup\fR | \fB\-\-help\fR | \fB\-\-version\fR]
+.SH DESCRIPTION
+.B gxde-autotrash
+opens a small Qt 6 / DTK2Widget window that configures the GXDE automatic
+trash cleanup service. The automatic cleanup is scheduled with
+.BR gxde-k9 (1)
+and also runs at login. The actual deletion is delegated to
+.BR autotrash (1).
+.PP
+The retention period, the cleanup schedule and the login autostart entry are
+written to the files listed in the
+.B FILES
+section.
+.SH OPTIONS
+.TP
+.B \-\-cleanup
+Clean the trash using the configured retention period. This is the mode used
+by the gxde-k9 timer and the login autostart entry; it does not open a window.
+.TP
+.B \-h, \-\-help
+Show a short usage message.
+.TP
+.B \-v, \-\-version
+Show the version.
+.SH FILES
+.TP
+.I ~/.config/GXDE/gxde-autotrash/autotrash_manager.conf
+Stores the retention period as a
+.B CLEANUP_DAYS
+variable.
+.TP
+.I ~/.local/share/GXDE/gxde-k9/timer/autotrash.timer
+The gxde-k9 timer that runs the cleanup every six hours.
+.TP
+.I ~/.config/autostart/autotrash.desktop
+The login autostart entry that runs the cleanup.
+.SH SEE ALSO
+.BR autotrash (1),
+.BR gxde-k9 (1)
+.SH AUTHOR
+shenmo <shenmo@spark-app.store>

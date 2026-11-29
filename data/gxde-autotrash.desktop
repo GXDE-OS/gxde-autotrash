@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Name=Auto Trash Cleaner
+Name[zh_CN]=自动清理回收站
+Comment=Configure automatic cleanup of the trash
+Comment[zh_CN]=配置回收站自动清理
+Type=Application
+Exec=gxde-autotrash
+Icon=gxde-autotrash
+X-GXDE-SysAssistant-Categories=system-tools

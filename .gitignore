@@ -1,0 +1,29 @@
+# Build directories
+/build/
+/build-*/
+/build-qt6/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*_autogen/
+*.moc
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.o
+*.qm
+
+# Debian build artifacts
+debian/files
+debian/*.substvars
+debian/*.debhelper*
+debian/.debhelper/
+debian/debhelper-build-stamp
+debian/tmp/
+debian/gxde-autotrash/
+obj-*/
+
+# Editors
+*~
+.vscode/
+.idea/
