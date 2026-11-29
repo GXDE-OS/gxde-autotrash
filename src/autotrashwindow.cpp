@@ -10,6 +10,7 @@
 #include <DLineEdit>
 #include <DSuggestButton>
 #include <DTitlebar>
+#include <DWidgetUtil>
 #include <DWidget>
 #include <dswitchbutton.h>
 
@@ -27,6 +28,7 @@
 #include <QSignalBlocker>
 #include <QStringList>
 #include <QTimer>
+#include <QWindow>
 #include <QVBoxLayout>
 #include <QVariantMap>
 
@@ -97,6 +99,21 @@ AutoTrashWindow::AutoTrashWindow(QWidget *parent)
 
     connect(m_core, &AutoTrashCore::cleanupFinished, this,
             &AutoTrashWindow::onCleanupFinished);
+}
+
+void AutoTrashWindow::showCentered()
+{
+    const QSize preferredSize = size();
+    show();
+
+    // dtk2widget/dxcb may shrink the native window to its internal default
+    // (about 160x160) when the DMainWindow is shown, ignoring QWidget::resize()
+    // and the minimum size. Resizing the QWindow after show() is what reaches
+    // the platform plugin, and keeps the dxcb integration working.
+    if (windowHandle() && windowHandle()->size() != preferredSize)
+        windowHandle()->resize(preferredSize);
+
+    Dtk::Widget::moveToCenter(this);
 }
 
 void AutoTrashWindow::setupUi()

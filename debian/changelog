@@ -1,3 +1,10 @@
+gxde-autotrash (2.0.1) unstable; urgency=low
+
+  * Fix the window shrinking to about 160x160 on X11/dxcb sessions by
+    applying the requested size to the native QWindow after showing it.
+
+ -- shenmo <shenmo@spark-app.store>  Sun, 29 Nov 2026 14:23:00 +0800
+
 gxde-autotrash (2.0.0) unstable; urgency=low
 
   * Rewrite the management UI with Qt 6 and DTK2Widget, replacing the

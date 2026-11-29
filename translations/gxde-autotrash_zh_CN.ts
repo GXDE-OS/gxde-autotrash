@@ -51,25 +51,25 @@
 <context>
     <name>AutoTrashWindow</name>
     <message>
-        <location filename="../src/autotrashwindow.cpp" line="+62"/>
+        <location filename="../src/autotrashwindow.cpp" line="+65"/>
         <source>Autotrash</source>
         <translation>Autotrash</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location line="+232"/>
+        <location line="+247"/>
         <source>Trash cleanup complete.</source>
         <translation>回收站清理完成。</translation>
     </message>
     <message>
-        <location line="-221"/>
+        <location line="-236"/>
         <location line="+6"/>
         <source>Autotrash Manager</source>
         <translation>Autotrash 管理工具</translation>
     </message>
     <message>
         <location line="+14"/>
-        <location line="+94"/>
+        <location line="+109"/>
         <source>Settings are saved automatically.</source>
         <translation>设置会自动保存。</translation>
     </message>

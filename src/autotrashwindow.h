@@ -27,6 +27,11 @@ class AutoTrashWindow : public Dtk::Widget::DMainWindow
 public:
     explicit AutoTrashWindow(QWidget *parent = nullptr);
 
+    // Shows, applies the intended size and centers the window. The size is
+    // applied to the native QWindow because the dxcb platform plugin otherwise
+    // shrinks DMainWindow to its internal default size on X11 sessions.
+    void showCentered();
+
 protected:
     void closeEvent(QCloseEvent *event) override;
     void changeEvent(QEvent *event) override;

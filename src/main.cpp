@@ -5,7 +5,6 @@
 #include "autotrashwindow.h"
 
 #include <DApplication>
-#include <DWidgetUtil>
 
 #include <QCoreApplication>
 #include <QIcon>
@@ -143,8 +142,7 @@ int main(int argc, char *argv[])
     installTranslations(app);
 
     AutoTrashWindow window;
-    window.show();
-    Dtk::Widget::moveToCenter(&window);
+    window.showCentered();
 
     return app.exec();
 }
